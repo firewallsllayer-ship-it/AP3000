@@ -1,0 +1,19 @@
+[package]
+name = "universal-controller"
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+description = "Cross-platform, read-only serial telemetry monitor"
+readme = "README.md"
+
+[dependencies]
+ratatui = "0.28"
+crossterm = "0.28"
+serialport = "4.6"
+chrono = { version = "0.4", features = ["clock"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+codegen-units = 1

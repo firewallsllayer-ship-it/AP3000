@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Universal Monitor
+Comment=Read-only USB and serial telemetry monitor
+Exec=universal-controller
+Icon=universal-controller
+Terminal=true
+Categories=Utility;Development;System;
